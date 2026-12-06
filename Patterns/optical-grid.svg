@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="288" viewBox="0 0 288 288">
+  <title>Eye optical grid</title>
+  <defs><pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+    <path d="M0 36s13-22 36-22 36 22 36 22-13 22-36 22S0 36 0 36Z" fill="none" stroke="#7fa4d6" stroke-opacity=".34"/>
+    <circle cx="36" cy="36" r="7" fill="none" stroke="#7fa4d6" stroke-opacity=".34"/>
+  </pattern></defs>
+  <path fill="#18283d" d="M0 0h288v288H0z"/><path fill="url(#grid)" d="M0 0h288v288H0z"/>
+</svg>

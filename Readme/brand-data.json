@@ -1,0 +1,120 @@
+{
+  "palettes": [
+    [
+      "Light",
+      [
+        [
+          "Pearl",
+          "#E1E3E5"
+        ],
+        [
+          "Ink",
+          "#1C1C1E"
+        ],
+        [
+          "Paper",
+          "#F2F3F5"
+        ]
+      ]
+    ],
+    [
+      "Dark",
+      [
+        [
+          "Charcoal",
+          "#101012"
+        ],
+        [
+          "Mist",
+          "#F2F2F7"
+        ],
+        [
+          "Slate",
+          "#303237"
+        ]
+      ]
+    ],
+    [
+      "Accents",
+      [
+        [
+          "Action blue",
+          "#006FE6"
+        ],
+        [
+          "Screening mint",
+          "#A0EBC2"
+        ],
+        [
+          "Conditions rose",
+          "#FF8F97"
+        ],
+        [
+          "Dev ice",
+          "#A8CBFF"
+        ]
+      ]
+    ]
+  ],
+  "campaigns": [
+    [
+      "bus-stop",
+      "Bus shelter",
+      "Evening transit shelter with the Eye campaign on its illuminated panel",
+      "A better break."
+    ],
+    [
+      "mural",
+      "Community mural",
+      "Eye wordmark painted on a blue brick wall",
+      "Look up."
+    ],
+    [
+      "optics",
+      "Optical study",
+      "A cutaway rendering from the Eye anatomy atlas displayed between optical lenses",
+      "Eye Anatomy",
+      "/anatomy/"
+    ],
+    [
+      "screening",
+      "Screening desk",
+      "The Eye vision screening start page on a laptop at a vision education event",
+      "Eye Screening",
+      "/screening/"
+    ],
+    [
+      "print",
+      "Editorial spread",
+      "Eye wordmark on the left page of an open design magazine",
+      "Eye for Mac"
+    ],
+    [
+      "transit",
+      "Transit campaign",
+      "Eye wordmark on a sign inside a blue-lit train",
+      "Rest your eyes."
+    ],
+    [
+      "desk",
+      "Desktop preview",
+      "The Eye for Mac dashboard on a monitor in a sunlit workspace",
+      "Make time to blink.",
+      "/"
+    ],
+    [
+      "object",
+      "Glass study",
+      "Optical sculpture cast in clear blue resin",
+      "Eye Dev",
+      "/dev/"
+    ],
+    [
+      "street-poster",
+      "Condition awareness",
+      "Eye awareness campaign with red condition labels and a green app invitation",
+      "Get the Eye app",
+      "/conditions/"
+    ]
+  ]
+}
