@@ -13,7 +13,7 @@ Eye is a macOS app that tracks blinks and head position and reminds you to take 
 
 ## Logo
 
-Use the [Eye lockup](Logo/eye-lockup.svg) for standalone brand identification. The [ink](Logo/eye-wordmark-ink.svg) and [white](Logo/eye-wordmark-white.svg) wordmarks are outlined SVGs for light and dark placements. Choose the supplied [Eye app avatar](Avatar/) below 32 px and keep one quarter of the tile width clear on each side.
+Use the flat [ink lockup](Logo/eye-lockup-ink.svg) on light backgrounds and the flat [white lockup](Logo/eye-lockup-white.svg) on dark backgrounds. The [ink wordmark](Logo/eye-wordmark-ink.svg) and [white wordmark](Logo/eye-wordmark-white.svg) are outlined SVGs for placements that need the lettering alone. Choose the supplied [Eye app avatar](Avatar/) below 32 px and keep one quarter of the tile width clear on each side.
 
 [![Eye lockup construction](Readme/logo-construction.svg)](Readme/logo-construction.svg)
 

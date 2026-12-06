@@ -4,9 +4,9 @@ Eye is a native macOS app for live eye tracking, blink reminders and daily histo
 
 ## App icon and wordmark
 
-The dark icon is the 2048 pixel Eye Ribbon master with its black tile and silver eye. The light icon is the matching pearl tile with a graphite eye. Use the two as supplied and choose the variant that separates cleanly from the background. The transparent PNGs work in mockups and print layouts. The ICO files contain seven sizes from 16 to 256 pixels for shortcuts and browser surfaces. The outlined Inter SemiBold wordmarks are available as ink and white SVGs. The layered SVG lockup pairs the charcoal app icon with those same Inter outlines and a graphite or silver finish.
+The dark icon is the 2048 pixel Eye Ribbon master with its black tile and silver eye. The light icon is the matching pearl tile with a graphite eye. Use the two as supplied and choose the variant that separates cleanly from the background. The transparent PNGs work in mockups and print layouts. The ICO files contain seven sizes from 16 to 256 pixels for shortcuts and browser surfaces. The outlined Inter SemiBold wordmarks are available as ink and white SVGs. The flat lockup pairs Eye’s website symbol with the outlined Inter wordmark. Use the ink SVG on light surfaces and the white SVG on dark surfaces.
 
-Give the icon clear space of at least one quarter of its tile width on each side. Keep equal proportions and use the full tile. Use the 512 pixel PNG for ordinary digital placements and the 2048 pixel master for high resolution exports. Below 32 pixels, use the standalone icon. In icon and type compositions, align the pupil with the apparent body of the wordmark and preserve the natural descender.
+Give the icon clear space of at least one quarter of its tile width on each side. Keep equal proportions and use the full tile. Use the 512 pixel PNG for ordinary digital placements and the 2048 pixel master for high resolution exports. Below 32 pixels, use the standalone app icon. Keep a quarter of the symbol box clear around the flat lockup. In icon and type compositions, align the pupil with the apparent body of the wordmark and preserve the natural descender.
 
 ## Color and typography
 
