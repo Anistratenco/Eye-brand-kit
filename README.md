@@ -17,7 +17,9 @@ The [Eye app icon and favicon](Avatar/eye-icon-light.ico) are the primary produc
 
 Use the flat [ink lockup](Logo/eye-lockup-ink.svg) on light backgrounds and the flat [white lockup](Logo/eye-lockup-white.svg) on dark backgrounds. The [ink wordmark](Logo/eye-wordmark-ink.svg) and [white wordmark](Logo/eye-wordmark-white.svg) are outlined SVGs for placements that need the lettering alone. Choose the supplied [Eye app avatar](Avatar/) below 32 px and keep one quarter of the tile width clear on each side.
 
-[![Eye lockup construction](Readme/logo-construction.svg)](Readme/logo-construction.svg)
+[![Eye app icon clear space](Readme/app-icon-construction.svg)](Readme/app-icon-construction.svg)
+
+The [flat lockup diagram](Readme/logo-construction.svg) shows spacing for the alternate lockups.
 
 Keep the full tile upright and scale the artwork proportionally. Put texture, animation, and illustration into the surrounding composition. The [brand guidelines](Readme/eye-brand-guidelines.md) cover clear space and colorways.
 
