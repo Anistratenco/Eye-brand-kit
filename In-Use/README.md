@@ -1,12 +1,12 @@
 # Eye in use
 
-Nine original campaign concepts for transit, a wall mural, glass and optical studies, vision education, editorial print, and desktop use. These are illustrative mockups.
+Nine original campaign concepts for transit, a wall mural, vision screening, editorial print, and desktop use. These are illustrative mockups.
 
 | Placement | Campaign concept |
 | --- | --- |
+| Vision Screening | [Preview](screening-preview.webp) |
 | Bus shelter | [Preview](bus-stop.webp) |
 | Community mural | [Preview](mural.webp) |
-| Optical study | [Preview](optics.webp) |
 | Screening at the library | [Preview](screening.webp) |
 | Editorial spread | [Preview](print.webp) |
 | Transit campaign | [Preview](transit.webp) |

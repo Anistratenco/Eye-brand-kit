@@ -13,6 +13,8 @@ Eye is a macOS app that tracks blinks and head position and reminds you to take 
 
 ## Logo
 
+The [Eye app icon and favicon](Avatar/eye-icon-light.ico) are the primary product artwork. The charcoal icon is also available in [ICO](Avatar/eye-icon-dark.ico) and [PNG](Avatar/eye-icon-dark-512.png).
+
 Use the flat [ink lockup](Logo/eye-lockup-ink.svg) on light backgrounds and the flat [white lockup](Logo/eye-lockup-white.svg) on dark backgrounds. The [ink wordmark](Logo/eye-wordmark-ink.svg) and [white wordmark](Logo/eye-wordmark-white.svg) are outlined SVGs for placements that need the lettering alone. Choose the supplied [Eye app avatar](Avatar/) below 32 px and keep one quarter of the tile width clear on each side.
 
 [![Eye lockup construction](Readme/logo-construction.svg)](Readme/logo-construction.svg)
@@ -44,7 +46,7 @@ The Eye wordmark uses outlined Inter SemiBold. Open Runde is the reading and con
 
 [Optical grid](Patterns/optical-grid.svg) is an accent for campaign backgrounds and technical illustrations. [Screening, Conditions, and Dev signatures](Derivatives/) use the supplied Eye wordmark and a product label. Keep the labels out of the main logo artwork.
 
-The [in use gallery](In-Use/) contains nine concept placements across public spaces, editorial print, 3D studies, and screens. The scenes are generated mockups with Eye artwork and campaign copy applied separately.
+The [in use gallery](In-Use/) contains nine concept placements across public spaces, editorial print, and screens. The bus shelter, mural, and transit images depict Eye artwork on physical surfaces.
 
 [Eye Dev](https://geteye.app/dev/) is the developer landing page. The [SDK status](Dev/) explains what is available now.
 

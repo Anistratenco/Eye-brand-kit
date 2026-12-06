@@ -58,23 +58,27 @@
   ],
   "campaigns": [
     [
+      "screening-preview",
+      "Vision Screening",
+      ""
+    ],
+    [
       "bus-stop",
       "Bus shelter",
-      "Evening transit shelter with the Eye campaign on its illuminated panel",
+      "Eye bus shelter poster lit by late afternoon sun on a wet city street",
       "A better break."
     ],
     [
       "mural",
       "Community mural",
-      "Eye wordmark painted on a blue brick wall",
+      "Bicyclist passing a painted Eye mural on warm brick",
       "Look up."
     ],
     [
-      "optics",
-      "Optical study",
-      "A cutaway rendering from the Eye anatomy atlas displayed between optical lenses",
-      "Eye Anatomy",
-      "/anatomy/"
+      "transit",
+      "Transit campaign",
+      "Eye poster inside a train, lit by window reflections",
+      "Rest your eyes."
     ],
     [
       "screening",
@@ -88,12 +92,6 @@
       "Editorial spread",
       "Eye wordmark on the left page of an open design magazine",
       "Eye for Mac"
-    ],
-    [
-      "transit",
-      "Transit campaign",
-      "Eye wordmark on a sign inside a blue-lit train",
-      "Rest your eyes."
     ],
     [
       "desk",
